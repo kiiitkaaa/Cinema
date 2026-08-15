@@ -1,0 +1,7 @@
+.home {
+  margin: 32px 0;
+
+  @media (max-width: 480px) {
+    margin: 0;
+  }
+}

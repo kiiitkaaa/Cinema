@@ -1,0 +1,68 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(10, 11, 11, 0.9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+
+  .modal {
+    position: relative;
+    width: 90%;
+    max-width: 1200px;
+    aspect-ratio: 16 / 9;
+    background-color: #747474;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    z-index: 1001;
+
+    @media (max-width: 1400px) {
+      width: 80%;
+    }
+
+    @media (max-width: 600px) {
+      width: 100%;
+    }
+
+    .closeButton {
+      position: absolute;
+      top: 0;
+      right: -72px;
+      width: 48px;
+      height: 48px;
+      background-color: #fff;
+      cursor: pointer;
+      z-index: 1002;
+
+      @media (max-width: 900px) {
+        width: 32px;
+        height: 32px;
+        right: -42px;
+      }
+
+      @media (max-width: 700px) {
+        top: 8px;
+        right: 8px;
+      }
+    }
+
+    .videoContainer {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      background-color: #000;
+      overflow: hidden;
+
+      .iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+    }
+  }
+}
+
+

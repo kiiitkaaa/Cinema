@@ -1,0 +1,194 @@
+.random {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  @media (max-width: 1400px) {
+    flex-direction: column-reverse;
+    gap: 24px;
+  }
+
+  .info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    @media (max-width: 800px) {
+      gap: 12px;
+      padding-bottom: 24px;
+    }
+
+    .infoHeader {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      div {
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.7);
+
+        @media (max-width: 800px) {
+          font-size: 14px;
+          line-height: 20px;
+        }
+      }
+    }
+
+    .title {
+      font-size: 48px;
+      line-height: 56px;
+      font-weight: 700;
+      color: #fff;
+
+      @media (max-width: 800px) {
+        font-size: 24px;
+        line-height: 32px;
+      }
+    }
+
+    .plotContainer {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+
+      @media (max-width: 800px) {
+        gap: 4px;
+      }
+
+      .plot {
+        font-size: 24px;
+        line-height: 32px;
+        font-weight: 400;
+        color: rgba(255, 255, 255, 0.7);
+
+        @media (max-width: 800px) {
+          font-size: 18px;
+          line-height: 24px;
+        }
+      }
+
+      .plotCollapsed {
+        display: -webkit-box;
+        -webkit-line-clamp: 4;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+
+      .plotExpanded {
+        display: block;
+      }
+
+      .expandButton {
+        background: none;
+        border: none;
+        color: rgba(255, 255, 255, 0.7);
+        font-size: 18px;
+        font-weight: 400;
+        cursor: pointer;
+        align-self: flex-start;
+        padding: 0;
+        text-decoration: underline;
+        transition: color 0.2s;
+        outline: none;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+
+        @media (max-width: 800px) {
+          font-size: 14px;
+        }
+
+        &:hover {
+          color: rgba(255, 255, 255, 0.9);
+        }
+      }
+    }
+
+    .buttons {
+      margin-top: 60px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+
+      button {
+        outline: none;
+        user-select: none;
+        -webkit-tap-highlight-color: transparent;
+      }
+
+      @media (max-width: 1400px) {
+        margin-top: 32px;
+      }
+
+      @media (max-width: 800px) {
+        margin-top: 32px;
+
+        &.fullButtons {
+          flex-direction: column;
+          align-items: stretch;
+          gap: 16px;
+
+          .trailerButton {
+            width: 100%;
+
+            button {
+              width: 100%;
+            }
+          }
+
+          .otherButtons {
+            width: 100%;
+            justify-content: space-between;
+
+            button:first-child {
+              flex: 1;
+            }
+          }
+        }
+      }
+
+      .trailerButton {
+        @media (max-width: 800px) {
+          flex: 1;
+
+          button {
+            width: 100%;
+          }
+        }
+      }
+
+      .otherButtons {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+    }
+  }
+
+  .preview {
+    .poster {
+      max-width: 680px;
+      max-height: 550px;
+      border-radius: 16px;
+
+      @media (max-width: 800px) {
+        max-width: 100%;
+      }
+    }
+  }
+}
+
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotating {
+  animation: rotate 1s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}

@@ -1,0 +1,66 @@
+.genres {
+  margin-top: 64px;
+  margin-bottom: 120px;
+
+  @media (max-width: 480px) {
+    margin-top: 16px;
+    margin-bottom: 40px;
+  }
+
+  .title {
+    .skeletonTitle {
+      width: 300px;
+      height: 56px;
+      background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.1) 0%,
+        rgba(255, 255, 255, 0.15) 50%,
+        rgba(255, 255, 255, 0.1) 100%
+      );
+      background-size: 200% 100%;
+      animation: skeleton-loading 1.5s ease-in-out infinite;
+      border-radius: 8px;
+
+      @media (max-width: 900px) {
+        width: 200px;
+        height: 32px;
+      }
+    }
+  }
+
+  .cards {
+    margin-top: 64px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 64px 40px;
+
+    @media (max-width: 1500px) {
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    @media (max-width: 1200px) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (max-width: 900px) {
+      margin-top: 40px;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 680px) {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+  }
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+

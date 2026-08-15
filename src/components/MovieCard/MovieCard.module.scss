@@ -1,0 +1,80 @@
+.card {
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+
+  .poster {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 80px 0 rgba(255, 255, 255, 0.33);
+
+    @media (max-width: 1000px) {
+      box-shadow: 0 0 32px 0 rgba(255, 255, 255, 0.33);
+    }
+  }
+
+  .emptyPoster {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #fff;
+    background-color: #333333;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 0 80px 0 rgba(255, 255, 255, 0.33);
+
+    @media (max-width: 1000px) {
+      box-shadow: 0 0 32px 0 rgba(255, 255, 255, 0.33);
+    }
+  }
+
+  .index {
+    position: absolute;
+    top: -12px;
+    left: -12px;
+    padding: 8px 24px;
+    background-color: #fff;
+    border-radius: 50px;
+    font-size: 24px;
+    line-height: 32px;
+    font-weight: 700;
+    color: #6A5DC2;
+  }
+
+  .closeButton {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    background-color: #fff;
+    border-radius: 50%;
+    z-index: 1;
+    opacity: 0;
+    transition: opacity 0.2s;
+
+    @media (max-width: 1000px) {
+      opacity: 1;
+    }
+  }
+
+  &:hover .closeButton {
+    opacity: 1;
+  }
+}

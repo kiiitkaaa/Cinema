@@ -1,0 +1,42 @@
+.inputWrapper {
+  position: relative;
+  width: 340px;
+
+  .inputImg {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    left: 16px;
+    width: 24px;
+    height: 24px;
+  }
+
+  &.inputWrapperInvalid {
+    .inputImg {
+      filter: brightness(0) saturate(100%) invert(48%) sepia(79%) saturate(2476%) hue-rotate(330deg) brightness(98%) contrast(96%);
+    }
+  }
+
+  .input {
+    width: 100%;
+    padding: 16px 16px 16px 52px;
+    outline: none;
+    border: 1px solid rgba(0,0,0,0.4);
+    border-radius: 8px;
+    font-size: 18px;
+    line-height: 24px;
+    transition: border-color 0.2s;
+
+    &:hover:not(.inputInvalid) {
+      border-color: #B4A9FF;
+    }
+
+    &:focus:not(.inputInvalid) {
+      border-color: #B4A9FF;
+    }
+
+    &.inputInvalid {
+      border-color: #FF7575;
+    }
+  }
+}
